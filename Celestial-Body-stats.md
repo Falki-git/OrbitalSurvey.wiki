@@ -1,0 +1,263 @@
+<table>
+<thead>
+  <tr>
+    <th rowspan="2">Body</th>
+    <th rowspan="2">Radius (m)</th>
+    <th rowspan="2">Gravity ASL</th>
+    <th rowspan="2">Has<br>Atmoshpere</th>
+    <th rowspan="2">Atmo<br>Depth (m)</th>
+    <th rowspan="2">SOI (m) *</th>
+    <th rowspan="2">Nearest<br>moon (m) *</th>
+    <th rowspan="2">Body<br>Category</th>
+    <th colspan="2">Min/Ideal/Max Alt (m)</th>
+    <th colspan="4">At what sea level altitude does Warp Factor unlock (m) **</th>
+  </tr>
+  <tr>
+    <th>Visual</th>
+    <th>Region</th>
+    <th>x100</th>
+    <th>x1,000</th>
+    <th>x10,000</th>
+    <th>x100,000</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Gilly</td>
+    <td>13,000</td>
+    <td>0.004995</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>126,123</td>
+    <td></td>
+    <td rowspan="6">Small</td>
+    <td rowspan="6">60,000<br>170,000<br>220,000</td>
+    <td rowspan="6">60,000<br>220,000<br>300,000</td>
+    <td>12,000</td>
+    <td>62,000</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Pol</td>
+    <td>44,000</td>
+    <td>0.038013</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>1,042,138</td>
+    <td></td>
+    <td>8,000</td>
+    <td>59,000</td>
+    <td>160,000</td>
+    <td>510,000</td>
+  </tr>
+  <tr>
+    <td>Minmus</td>
+    <td>60,000</td>
+    <td>0.050017</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>2,247,428</td>
+    <td></td>
+    <td>15,000</td>
+    <td>65,000</td>
+    <td>165,000</td>
+    <td>515,000</td>
+  </tr>
+  <tr>
+    <td>Bop</td>
+    <td>65,000</td>
+    <td>0.060020</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>1,221,060</td>
+    <td></td>
+    <td>64,000</td>
+    <td>110,000</td>
+    <td>214,000</td>
+    <td>562,000</td>
+  </tr>
+  <tr>
+    <td>Ike</td>
+    <td>130,000</td>
+    <td>0.112131</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>1,049,598</td>
+    <td></td>
+    <td>21,000</td>
+    <td>71,000</td>
+    <td>170,000</td>
+    <td>520,000</td>
+  </tr>
+  <tr>
+    <td>Dres</td>
+    <td>138,000</td>
+    <td>0.115039</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>32,832,840</td>
+    <td></td>
+    <td>13,000</td>
+    <td>63,000</td>
+    <td>160,000</td>
+    <td>510,000</td>
+  </tr>
+  <tr>
+    <td>Mun</td>
+    <td>200,000</td>
+    <td>0.166057</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>2,429,559</td>
+    <td></td>
+    <td rowspan="5">Medium</td>
+    <td rowspan="5">100,000<br>300,000<br>500,000</td>
+    <td rowspan="5">300,000<br>500,000<br>700,000</td>
+    <td>9,300</td>
+    <td>65,000</td>
+    <td>165,000</td>
+    <td>510,000</td>
+  </tr>
+  <tr>
+    <td>Eeloo</td>
+    <td>210,000</td>
+    <td>0.172059</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>119,082,941</td>
+    <td></td>
+    <td>26,000</td>
+    <td>75,000</td>
+    <td>175,000</td>
+    <td>530,000</td>
+  </tr>
+  <tr>
+    <td>Moho</td>
+    <td>250,000</td>
+    <td>0.275230</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>9,646,663</td>
+    <td></td>
+    <td>13,000</td>
+    <td>65,000</td>
+    <td>165,000</td>
+    <td>515,000</td>
+  </tr>
+  <tr>
+    <td>Vall</td>
+    <td>300,000</td>
+    <td>0.235080</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>2,406,400</td>
+    <td></td>
+    <td>9,000</td>
+    <td>60,000</td>
+    <td>160,000</td>
+    <td>510,000</td>
+  </tr>
+  <tr>
+    <td>Duna</td>
+    <td>320,000</td>
+    <td>0.300102</td>
+    <td>TRUE</td>
+    <td>50,000</td>
+    <td></td>
+    <td>2,000,000</td>
+    <td>50,000</td>
+    <td>100,000</td>
+    <td>200,000</td>
+    <td>550,000</td>
+  </tr>
+  <tr>
+    <td>Laythe</td>
+    <td>500,000</td>
+    <td>0.800273</td>
+    <td>TRUE</td>
+    <td>50,000</td>
+    <td>3,723,645</td>
+    <td></td>
+    <td rowspan="5">Large</td>
+    <td rowspan="5">500,000<br>800,000<br>1,100,000</td>
+    <td rowspan="5">1,000,000<br>1,500,000<br>2,000,000</td>
+    <td>50,000</td>
+    <td>100,000</td>
+    <td>200,000</td>
+    <td>550,000</td>
+  </tr>
+  <tr>
+    <td>Kerbin</td>
+    <td>600,000</td>
+    <td>1.000342</td>
+    <td>TRUE</td>
+    <td>70,000</td>
+    <td></td>
+    <td>9,500,000</td>
+    <td>70,000</td>
+    <td>120,000</td>
+    <td>220,000</td>
+    <td>570,000</td>
+  </tr>
+  <tr>
+    <td>Tylo</td>
+    <td>600,000</td>
+    <td>0.800273</td>
+    <td>FALSE</td>
+    <td>-</td>
+    <td>10,856,518</td>
+    <td></td>
+    <td>49,000</td>
+    <td>100,000</td>
+    <td>200,000</td>
+    <td>550,000</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>700,000</td>
+    <td>1.700581</td>
+    <td>TRUE</td>
+    <td>90,000</td>
+    <td></td>
+    <td>14,000,000</td>
+    <td>90,000</td>
+    <td>140,000</td>
+    <td>240,000</td>
+    <td>590,000</td>
+  </tr>
+  <tr>
+    <td>Jool</td>
+    <td>6,000,000</td>
+    <td>0.800273</td>
+    <td>TRUE</td>
+    <td>200,000</td>
+    <td></td>
+    <td>23,000,000</td>
+    <td>200,000</td>
+    <td>250,000</td>
+    <td>360,000</td>
+    <td>700,000</td>
+  </tr>
+  <tr>
+    <td>Kerbol</td>
+    <td>261,600,000</td>
+    <td>1.746847</td>
+    <td>FALSE</td>
+    <td>600,000</td>
+    <td></td>
+    <td>42,000 M</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</tbody>
+</table>
+
+\* KSP1 values
+
+\*\* Empirically gathered. Might not be accurate.
